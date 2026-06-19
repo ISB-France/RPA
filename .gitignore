@@ -1,0 +1,18 @@
+# Python virtualenv (if recreated at repo root)
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Secrets
+.env
+**/.env
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Client/business documents (sensitive, not code)
+downloads/
+**/downloads/

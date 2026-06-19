@@ -1,0 +1,4 @@
+OK
+total=42
+success=37
+errors=0
